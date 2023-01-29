@@ -2,14 +2,40 @@ Emby服务器相关配置
 
 
 1，Ubuntu服务器上安装qBittorent
-sudo apt update
-sudo apt upgrade
-sudo add-apt-repository ppa:qbittorrent-team/qbittorrent-stable
-sudo apt update
-sudo apt install qbittorrent
-qbittorrent
+
+<pre>
 Install qBittorrent on Ubuntu 20.04
 Step 1: Update your system
+
+First, make sure all your system packages are updated. Run the following commands:
+
+$ sudo apt update
+$ sudo apt upgrade
+
+Step 2: Add qBittorrent PPA on Ubuntu 20.04
+
+Next, we add the qBittorrent PPA(Personal Package Archive) in Ubuntu. Run the command:
+
+$ sudo add-apt-repository ppa:qbittorrent-team/qbittorrent-stable
+
+
+To proceed, press ENTER.
+
+Step 3: Install qbittorrent
+
+Next, update the repository and then install qbittorrent. Run the following commands:
+
+$ sudo apt update
+$ sudo apt install qbittorrent
+
+Press Y to continue with the installation. Another package will be installed in the process.
+
+Step 4. Opening qBittorrent.
+
+Once the installation is complete, launch qBittorrent from the applications menu on ubuntu or run the following command:
+
+$ qbittorrent
+</pre>
 
 First, make sure all your system packages are updated. Run the following commands:
 
