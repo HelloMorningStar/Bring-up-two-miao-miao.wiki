@@ -152,11 +152,12 @@ services:
     image: allanpk716/chinesesubfinder:latest
     volumes:
       - ./config:/config  # 冒号左边请修改为你想在主机上保存配置、日志等文件的路径
-      - ./media:/media    # 请修改为你的媒体目录，冒号右边可以改成你方便记忆的目录，多个媒体目录需要分别映射进来
+      - /home/usb/usb/data/media/movies:/media/movies    # 请修改为你的媒体目录，冒号右边可以改成你方便记忆的目录，多个媒体目录需要分别映射进来
+      - /home/usb/usb/data/media/Series:/media/series
       - ./browser:/root/.cache/rod/browser    # 容器重启后无需再次下载 chrome，除非 go-rod 更新
     environment:
-      - PUID=1026         # uid
-      - PGID=100          # gid
+      - PUID=1000         # uid
+      - PGID=1000         # gid
       - PERMS=true        # 是否重设/media权限
       - TZ=Asia/Shanghai  # 时区
       - UMASK=022         # 权限掩码
