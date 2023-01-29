@@ -1,3 +1,3 @@
-Welcome to the Bring-up-two-miao-miao wiki!
+Emby服务器相关配置
 
-学习智能化和生活是可以结合在一起的:)
+
