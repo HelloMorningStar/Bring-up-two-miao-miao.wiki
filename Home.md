@@ -8,7 +8,13 @@ sudo add-apt-repository ppa:qbittorrent-team/qbittorrent-stable
 sudo apt update
 sudo apt install qbittorrent
 qbittorrent
+Install qBittorrent on Ubuntu 20.04
+Step 1: Update your system
 
+First, make sure all your system packages are updated. Run the following commands:
+
+$ sudo apt update
+$ sudo apt upgrade
 ￼
 qBittorrent安装在ubuntu服务器后可以从网页端打开配置
 
