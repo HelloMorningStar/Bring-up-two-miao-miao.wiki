@@ -176,8 +176,8 @@ services:
 http://localhost:19035    
 配置chinesesubfinder     
      
-[docker上安装BAZARR](https://www.llewellynhughes.co.uk/post/installing-bazarr/)￼
-<pre>
+[docker上安装BAZARR](https://www.llewellynhughes.co.uk/post/installing-bazarr/)   
+<pre>   
 http://localhost:6767
 配置BAZARR
 </pre>
