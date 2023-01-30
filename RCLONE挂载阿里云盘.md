@@ -140,6 +140,12 @@ rclone lsd aliyunwebdav:/
 
 实际上很简单，我们通过rclone自带命令就可以实现盘的挂载
 # 创建目录来给阿里云盘挂载
+<pre>
+mkdir -p /usr/local/data
+
+rclone mount aliyunwebdav:/data /usr/local/data --cache-dir /tmp --allow-other --vfs-cache-mode writes --allow-non-empty
+</pre>
+
 mkdir -p /usr/local/webdav_test
  
 # 挂载命令(将云盘挂载到本地指定目录)
