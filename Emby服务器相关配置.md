@@ -5,6 +5,8 @@ wget https://github.com/MediaBrowser/Emby.Releases/releases/download/4.7.11.0/em
 sudo dpkg -i emby-server-deb_4.7.11.0_amd64.deb
 sudo systemctl status emby-server.service
 sudo ufw allow 8096
+安装bbr加速
+wget -N --no-check-certificate "https://gist.github.com/zeruns/a0ec603f20d1b86de6a774a8ba27588f/raw/4f9957ae23f5efb2bb7c57a198ae2cffebfb1c56/tcp.sh" && chmod +x tcp.sh && ./tcp.sh
 </pre>
 
 1，Ubuntu服务器上安装qBittorent
