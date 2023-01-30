@@ -3,6 +3,7 @@ Emby服务器相关配置
 sudo apt update && sudo apt upgrade
 wget https://github.com/MediaBrowser/Emby.Releases/releases/download/4.7.11.0/emby-server-deb_4.7.11.0_amd64.deb
 sudo dpkg -i emby-server-deb_4.7.11.0_amd64.deb
+sudo systemctl status emby-server.service
 
 </pre>
 
