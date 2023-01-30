@@ -17,11 +17,11 @@ services:
     container_name: aliyundrive-webdav
     restart: unless-stopped
     ports:
-      - '8080:8080'
+      - 8080:8080
     environment:
-      - REFRESH_TOKEN='your refresh token'
-      - WEBDAV_AUTH_USER=admin
-      - WEBDAV_AUTH_PASSWORD=admin
+      - REFRESH_TOKEN=your_token
+      - WEBDAV_AUTH_USER=****
+      - WEBDAV_AUTH_PASSWORD=****
     image: messense/aliyundrive-webdav
 
 
