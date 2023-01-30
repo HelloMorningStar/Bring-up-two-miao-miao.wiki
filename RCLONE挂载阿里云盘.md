@@ -132,3 +132,43 @@ e/n/d/r/c/s/q> q # 配置完成，退出
   | 安装完fuse后，再次执行挂载命令进行挂载
 
 </code><div class="hljs-control hljs-title" style="box-sizing: border-box; color: rgb(137, 189, 255); position: absolute; top: 16px; right: 20px; opacity: 0; transition: all 0.2s ease 0s; white-space: nowrap;"><div class="hljs-control-btn hljs-control-toggle-linenumber" tooltip-hide-linenumber="隐藏行号" tooltip-show-linenumber="显示行号" style="box-sizing: border-box; display: inline-block; opacity: 0.8; transition: all 0.2s ease 0s; cursor: pointer; margin-left: 15px; width: 12px; position: relative;"><i class="fa fa-list" style="box-sizing: border-box; display: inline-block; font-style: normal !important; font-variant-caps: normal !important; font-weight: normal !important; font-stretch: normal !important; line-height: 1 !important; font-family: FontAwesome !important; font-size: 14px !important; text-rendering: auto; -webkit-font-smoothing: antialiased;"></i></div><span class="Apple-converted-space"> </span><div class="hljs-control-btn hljs-control-toggle-break-line" tooltip-enable-breakline="开启折行" tooltip-disable-breakline="关闭折行" style="box-sizing: border-box; display: inline-block; opacity: 0.8; transition: all 0.2s ease 0s; cursor: pointer; margin-left: 15px; width: 12px; position: relative;"><i class="fa fa-align-left" style="box-sizing: border-box; display: inline-block; font-style: normal !important; font-variant-caps: normal !important; font-weight: normal !important; font-stretch: normal !important; line-height: 1 !important; font-family: FontAwesome !important; font-size: 14px !important; text-rendering: auto; -webkit-font-smoothing: antialiased;"></i></div><span class="Apple-converted-space"> </span><div class="hljs-control-btn hljs-control-copy" id="copy_btn_oFH94C2zuAktcI0FcVuVRhhd8xo9NyFB" tooltip="复制" style="box-sizing: border-box; display: inline-block; opacity: 0.8; transition: all 0.2s ease 0s; cursor: pointer; margin-left: 15px; width: 12px; position: relative;"><i class="fa fa-clipboard" style="box-sizing: border-box; display: inline-block; font-style: normal !important; font-variant-caps: normal !important; font-weight: normal !important; font-stretch: normal !important; line-height: 1 !important; font-family: FontAwesome !important; font-size: 14px !important; text-rendering: auto; -webkit-font-smoothing: antialiased;"></i></div><span class="Apple-converted-space"> </span><div class="hljs-control-btn hljs-control-fullscreen" tooltip-fullscreen="全屏" tooltip-exit-fullscreen="退出全屏" style="box-sizing: border-box; display: inline-block; opacity: 0.8; transition: all 0.2s ease 0s; cursor: pointer; margin-left: 15px; width: 12px; position: relative;"><i class="fa fa-arrows-alt" style="box-sizing: border-box; display: inline-block; font-style: normal !important; font-variant-caps: normal !important; font-weight: normal !important; font-stretch: normal !important; line-height: 1 !important; font-family: FontAwesome !important; font-size: 14px !important; text-rendering: auto; -webkit-font-smoothing: antialiased;"></i></div></div></pre><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; font-size: 16px; font-weight: 400; line-height: 1.8; overflow-wrap: break-word; caret-color: rgb(82, 95, 127); color: rgb(82, 95, 127); font-family: &quot;Open Sans&quot;, -apple-system, system-ui, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, SimSun, sans-serif; font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">好啦，这样就可以安心的跟小姐姐们玩耍啦~</p>
+<pre>
+服务化
+
+创建system的service
+
+vim /etc/systemd/system/rclone.service
+
+内容如下
+
+[Unit]
+Description=Rclone
+After=network-online.target
+[Service]
+Type=simple
+ExecStart=rclone mount aliyunwebdav:/webdav_test /usr/local/webdav_test --cache-dir /tmp --allow-other --vfs-cache-mode writes --allow-non-empty
+Restart=on-abort
+User=root
+[Install]
+WantedBy=default.target
+
+保存退出后，启动服务
+
+systemctl start rclone
+
+设置开机启动
+
+systemctl enable rclone
+
+其它操作命令
+
+# 重启
+systemctl restart rclone
+ 
+# 停止
+systemctl stop rclone
+ 
+# 状态
+systemctl status rclone
+
+</pre>
