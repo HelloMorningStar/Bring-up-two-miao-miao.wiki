@@ -1,13 +1,17 @@
 Emby服务器相关配置
 <pre>
+1，开启虚拟内存
+wget https://www.moerats.com/usr/shell/swap.sh && bash swap.sh
+2，安装bbr加速，甲骨文两个弹窗选择yes
+wget -N --no-check-certificate "https://gist.github.com/zeruns/a0ec603f20d1b86de6a774a8ba27588f/raw/4f9957ae23f5efb2bb7c57a198ae2cffebfb1c56/tcp.sh" && chmod +x tcp.sh && ./tcp.sh
+安装完成后，重启，再次运行脚本，选择7加速
+3，安装Emby server
 sudo apt update && sudo apt upgrade
 wget https://github.com/MediaBrowser/Emby.Releases/releases/download/4.7.11.0/emby-server-deb_4.7.11.0_amd64.deb
 sudo dpkg -i emby-server-deb_4.7.11.0_amd64.deb
 sudo systemctl status emby-server.service
 sudo ufw allow 8096
-安装bbr加速，甲骨文两个弹窗选择yes
-wget -N --no-check-certificate "https://gist.github.com/zeruns/a0ec603f20d1b86de6a774a8ba27588f/raw/4f9957ae23f5efb2bb7c57a198ae2cffebfb1c56/tcp.sh" && chmod +x tcp.sh && ./tcp.sh
-安装完成后，重启，再次运行脚本，选择7加速
+
 
 </pre>
 
