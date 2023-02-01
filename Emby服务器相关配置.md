@@ -16,7 +16,37 @@ sudo ufw allow 8096
 </pre>
 
 1，Ubuntu服务器上安装qBittorent
+<pre>
+建议只安装web版
+cd ~/dockers
+mkdir -p /qBittorrent/config
+cd qBittorrent
+nano docker-compose.yml
 
+复制内容：
+version: "2.1"
+services:
+  qbittorrent:
+    image: ghcr.io/linuxserver/qbittorrent
+    container_name: qbittorrent
+    environment:
+      - PUID=0
+      - PGID=0
+      - TZ=Europe/London
+      - UMASK_SET=022
+      - WEBUI_PORT=8081
+    volumes:
+      - ~/dockers/qBittorrent/config:/config
+      - /usr/local/data/media:/downloads
+    ports:
+      - 6881:6881
+      - 6881:6881/udp
+      - 8081:8081
+    restart: unless-stopped
+保存退出
+docker-compose up -d
+
+</pre>
 <pre>
 Install qBittorrent on Ubuntu 20.04   
 Step 1: Update your system   
