@@ -14,8 +14,9 @@ sudo ufw allow 8096
 
 
 </pre>
+
+1，Ubuntu服务器上安装qBittorent   
 https://hub.docker.com/r/linuxserver/qbittorrent
-1，Ubuntu服务器上安装qBittorent
 <pre>
 建议只安装web版
 cd ~/dockers
