@@ -27,8 +27,69 @@ rm /mnt/hqplayer/etc/systemd/system/sockets.target.wants/sshd.socket
 
 启动  
 `systemd-nspawn -b -D /mnt/hqplayer`  
-  
+<pre>
+Welcome to HQPlayer OS 4.x 3.4.1 (honister)!
+
+Queued start job for default target Multi-User System.
+
+……
+
+[  OK  ] Reached target Network.
+[  OK  ] Reached target Host and Network Name Lookups.
+
+HQPlayer OS 4.x 3.4.1 hqplayer console
+
+hqplayer login:
+
+输入root，回车即可
+</pre>  
 http://192.168.1.9:8088/config  
   
 自动启动   
-`systemd-nspawn -b -D /mnt/hqplayer`  
+`nano /etc/systemd/system/hqplayerd.service`  
+<pre>
+[Unit]
+Description=HQPlayer Embedded daemon
+Requires=systemd-networkd.service
+
+[Service]
+Type=simple
+ExecStart=systemd-nspawn -b -D /mnt/hqplayer
+Nice=-10
+IOSchedulingClass=realtime
+LimitMEMLOCK=1G
+LimitNICE=-10
+LimitRTPRIO=98
+
+[Install]
+WantedBy=multi-user.target
+</pre>
+  
+<pre>
+修改hqos中hqplayerd的依赖关系
+nano /mnt/hqplayer/lib/systemd/system/hqplayerd.service
+
+在Requires和After前面加上#号，
+[Unit]
+Description=HQPlayer Embedded daemon
+#Requires=systemd-networkd.service systemd-networkd-wait-online.service network-online.target sound.target systemd-udev-settle.service
+#After=systemd-networkd-wait-online.service network-online.target sound.target systemd-udev-settle.service local-fs.target remote-fs.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/hqplayerd
+Restart=always
+RestartSec=2
+EnvironmentFile=-/etc/default/hqplayerd
+#User=hqplayer
+Nice=-10
+IOSchedulingClass=realtime
+LimitMEMLOCK=1G
+LimitNICE=-10
+LimitRTPRIO=98
+
+[Install]
+WantedBy=multi-user.target
+</pre>
+  
+现在执行 systemctl enable --now hqplayerd 就可以自动启动了。
