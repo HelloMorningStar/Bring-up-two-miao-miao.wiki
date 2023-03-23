@@ -26,4 +26,9 @@ rm /mnt/hqplayer/etc/systemd/system/sockets.target.wants/sshd.socket
 </pre>
 
 启动  
-`systemd-nspawn -b -D /mnt/hqplayer`
+`systemd-nspawn -b -D /mnt/hqplayer`  
+  
+http://192.168.1.9:8088/config  
+  
+自动启动   
+`systemd-nspawn -b -D /mnt/hqplayer`  
