@@ -11,7 +11,7 @@ Disk identifier: 0E0121B2-F340-4E3C-B0C6-DE9FD467B895
 Device     Start     End Sectors  Size Type
 /dev/sdd1   2048   54047   52000 25.4M Microsoft basic data
 /dev/sdd2  55296 4646957 4591662  2.2G Linux filesystem</pre>
-
+`parted -l`  
 `mkdir -p /tmp/hqplayer`  
 `mount /dev/sdd2 /tmp/hqplayer`  
 `cp -av /tmp/hqplayer /mnt/hqplayer`
