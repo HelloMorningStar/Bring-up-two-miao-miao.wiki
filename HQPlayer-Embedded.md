@@ -14,7 +14,7 @@ Device     Start     End Sectors  Size Type
 `parted -l`  
 `mkdir -p /tmp/hqplayer`  
 `mount /dev/sdd2 /tmp/hqplayer`  
-`cp -av /tmp/hqplayer /mnt/hqplayer`
+`cp -av /tmp/hqplayer /mnt/`
 
 systemd-nspawn  
 <pre>
