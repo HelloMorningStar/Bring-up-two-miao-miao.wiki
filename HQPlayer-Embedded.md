@@ -18,11 +18,7 @@ Device     Start     End Sectors  Size Type
 
 systemd-nspawn  
 <pre>
-rm /mnt/hqplayer/etc/resolv.conf
-rm /mnt/hqplayer/var/lock
-rm /mnt/hqplayer/var/log
-rm /mnt/hqplayer/var/tmp
-rm /mnt/hqplayer/etc/systemd/system/sockets.target.wants/sshd.socket
+rm /mnt/hqplayer/etc/resolv.conf || rm /mnt/hqplayer/var/lock || rm /mnt/hqplayer/var/log || rm /mnt/hqplayer/var/tmp || rm /mnt/hqplayer/etc/systemd/system/sockets.target.wants/sshd.socket
 </pre>
 
 启动  
