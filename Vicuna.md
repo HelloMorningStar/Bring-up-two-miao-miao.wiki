@@ -1,4 +1,4 @@
-</pre>然后使用以下选项运行模型。如果有更好的选择，请告诉我。
+<pre>然后使用以下选项运行模型。如果有更好的选择，请告诉我。
 
 ./main \
   --model  ./models/ggml-vicuna-13b-4bit/ggml-vicuna-13b-4bit.bin \
