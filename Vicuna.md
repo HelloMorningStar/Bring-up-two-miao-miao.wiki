@@ -3,7 +3,7 @@
 ./main \
   --model  ./models/ggml-vicuna-13b-4bit/ggml-vicuna-13b-4bit.bin \
   --color \
-  --threads 7 \
+  --threads 8 \
   --batch_size 256 \
   --n_predict -1 \
   --top_k 12 \
