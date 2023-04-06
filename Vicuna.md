@@ -20,7 +20,7 @@
 A chat between a curious human and an artificial intelligence assistant.
 The assistant gives helpful, detailed, and polite answers to the human's questions.
 
-项目文件：eachadea/ggml-vicuna-13b-4bit</pre>
+项目文件：[eachadea/ggml-vicuna-13b-4bit](https://huggingface.co/eachadea/ggml-vicuna-13b-4bit)</pre>
 
 <pre>另,web ui
 https://huggingface.co/anon8231489123/vicuna-13b-GPTQ-4bit-128g
