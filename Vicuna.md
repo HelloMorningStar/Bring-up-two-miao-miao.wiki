@@ -24,4 +24,8 @@ The assistant gives helpful, detailed, and polite answers to the human's questio
 
 <pre>另,web ui
 https://huggingface.co/anon8231489123/vicuna-13b-GPTQ-4bit-128g
+
+
+~/miniconda3/condabin/conda
+
 </pre>
