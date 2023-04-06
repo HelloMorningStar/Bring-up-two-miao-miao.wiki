@@ -23,6 +23,9 @@ The assistant gives helpful, detailed, and polite answers to the human's questio
 项目文件：[eachadea/ggml-vicuna-13b-4bit](https://huggingface.co/eachadea/ggml-vicuna-13b-4bit)</pre>
 
 <pre>另,web ui
+
+https://learnubuntu.com/install-conda/
+
 https://huggingface.co/anon8231489123/vicuna-13b-GPTQ-4bit-128g
 
 
