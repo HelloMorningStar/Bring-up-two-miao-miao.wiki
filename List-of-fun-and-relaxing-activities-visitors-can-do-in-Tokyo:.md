@@ -1,5 +1,6 @@
-<pre>
 ## List of fun and relaxing activities visitors can do in Tokyo:
+<pre>
+
 1. Visit Ueno Park and enjoy a picnic or a leisurely walk through the beautiful gardens.
 2. Walk down the streets of Shimokitazawa and explore the local shops and cafes.
 3. Experience traditional Japanese culture by visiting the Oedo Onsen Monogatari for a relaxing hot spring bath.
