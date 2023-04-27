@@ -10,7 +10,7 @@
   --top_p 1 \
   --temp 0.36 \
   --repeat_penalty 1.05 \
-  --ctx_size 5120 \
+  --ctx_size 2048 \
   --instruct \
   --reverse-prompt '### Human:' \
   --file prompts/vicuna.txt
@@ -25,7 +25,7 @@
   --top_p 1 \
   --temp 0.36 \
   --repeat_penalty 1.05 \
-  --ctx_size 5120 \
+  --ctx_size 2048 \
   --instruct \
   --reverse-prompt '### Human:' \
   --file prompts/vicuna.txt
