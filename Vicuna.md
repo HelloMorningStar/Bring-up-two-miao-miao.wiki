@@ -15,6 +15,20 @@
   --reverse-prompt '### Human:' \
   --file prompts/vicuna.txt
 
+./main \
+  --model  ./models/ggml-vicuna-13b-4bit.bin \
+  --color \
+  --threads 4 \
+  --batch_size 256 \
+  --n_predict -1 \
+  --top_k 12 \
+  --top_p 1 \
+  --temp 0.36 \
+  --repeat_penalty 1.05 \
+  --ctx_size 5120 \
+  --instruct \
+  --reverse-prompt '### Human:' \
+  --file prompts/vicuna.txt
 还有我的提示文件
 
 A chat between a curious human and an artificial intelligence assistant.
